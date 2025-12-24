@@ -1,0 +1,83 @@
+[
+  {
+    "id": "1",
+    "titulo": "Shortinho Branco Florido",
+    "descricao": "Shortinho branco com estampa floral, ideal para o verão.",
+    "tamanhos": ["M"],
+    "valor": 19.90,
+    "categoria": "Shorts",
+    "estado": "Ótimo",
+    "tags": ["vintage", "jeans", "90s"],
+    "imagens": [
+      "img/shortinho_branco_florido (1).jpeg",
+      "img/shortinho_branco_florido (2).jpeg"
+    ]
+  },
+  {
+    "id": "2",
+    "titulo": "Shortinho mini Rosa",
+    "descricao": "Shortinho mini rosa.",
+    "tamanhos": ["M"],
+    "valor": 19.99,
+    "categoria": "Shorts",
+    "estado": "Bom",
+    "tags": ["floral", "verao", "romantico"],
+    "imagens": [
+      "img/shortinho_rosa_mini (1).jpeg",
+      "img/shortinho_rosa_mini (2).jpeg"
+    ]
+  },
+  {
+    "id": "3",
+    "titulo": "Camisola Vermelho Rendinhas",
+    "descricao": "Camisola vermelha com rendas delicadas, ideal para o verão.",
+    "tamanhos": [ "G"],
+    "valor": 24.90,
+    "categoria": "Camisolas",
+    "estado": "Bom",
+    "tags": ["romantico", "verao", "rendinha"],
+    "imagens": [
+        "img/camisola_vermelho_rendinha (1).jpeg",
+        "img/camisola_vermelho_rendinha (2).jpeg"
+    ]
+  },
+  {
+    "id": "4",
+    "titulo": "Blusa Listrada Cinza e Preto",
+    "descricao": "Blusa listrada cinza e preto com gola em v.",
+    "tamanhos": ["M"],
+    "valor": 29.00,
+    "categoria": "Blusas",
+    "estado": "Bom",
+    "tags": ["verao", "listras", "casual"],
+    "imagens": [
+      "img/blusinha_listrada_cinza_preto.jpeg"
+    ]
+  },
+  {
+    "id": "5",
+    "titulo": "Colete Preto Felpudo",
+    "descricao": "Colete preto felpudo, ideal para a noite.",
+    "tamanhos": ["G"],
+    "valor": 49.19,
+    "categoria": "Colete",
+    "estado": "Bom",
+    "tags": ["noite", "elegante", "inverno"],
+    "imagens": [
+      "img/colete_preto_felpudo.jpeg"
+    ]
+  },
+  {
+    "id": "6",
+    "titulo": "Colete Bege Estampado",
+    "descricao": "Colete bege com estampa.",
+    "tamanhos": ["G"],
+    "valor": 29.90,
+    "categoria": "Colete",
+    "estado": "Bom",
+    "tags": ["verao", "bege", "casual"],
+    "imagens": [
+      "img/colete_beje_estampado.jpeg"
+    ]
+  }
+]

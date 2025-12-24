@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Bretha Fashion</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header id="main-header"></header>
+
+        <main>
+            <section class="hero-carousel" id="heroCarousel">
+                <div class="carousel-track">
+                    <img src="https://picsum.photos/1600/900?random=101" alt="banner 1">
+                    <img src="https://picsum.photos/1600/900?random=102" alt="banner 2">
+                    <img src="https://picsum.photos/1600/900?random=103" alt="banner 3">
+                </div>
+                <button class="carousel-btn prev">‹</button>
+                <button class="carousel-btn next">›</button>
+            </section>
+
+            <div class="site-inner">
+                <aside id="leftSidebar" class="left-sidebar">
+                    <div class="sidebar-inner">
+                        <h4 class="sidebar-title">Categorias</h4>
+                        <nav id="menuCats" class="menu-cats">
+                            <button class="cat-btn" data-cat="home">Home</button>
+                            <button class="cat-btn" data-cat="novidades">Novidades</button>
+                            <button class="cat-btn" data-cat="Casacos">Casacos</button>
+                            <button class="cat-btn" data-cat="Saias">Saias</button>
+                            <button class="cat-btn" data-cat="Blusinhas">Blusinhas</button>
+                            <button class="cat-btn" data-cat="Calças">Calças</button>
+                            <button class="cat-btn" data-cat="Outros">Outros</button>
+                        </nav>
+                    </div>
+                </aside>
+
+                <section class="content-area" id="catalogArea">
+                    <section class="hero-intro">
+                        <div>
+                            <h1>Peças únicas, com história</h1>
+                            <p>Curadoria de roupas vintage e acessórios exclusivos.</p>
+                            <a href="#loja" class="cta-button">Ver novidades</a>
+                        </div>
+                        <div class="featured-img">
+                            <img src="https://picsum.photos/520/320?random=1" alt="coleção">
+                        </div>
+                    </section>
+
+                    <div class="grid" id="loja">
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer id="main-footer"></footer>
+        <script src="script.js"></script>
+    </body>
+</html>
